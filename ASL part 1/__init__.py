@@ -4,8 +4,8 @@ import jz_magmalink as ml
 
 @loadable_mod
 class AWSWMod(Mod):
-    name = "A Solitary Life - Part I"
-    version = "1.0.0"
+    name = "A Solitary Life Part I"
+    version = "1.1.0"
     author = "DragonEmperor"
     dependencies = ["MagmaLink", "A Solitary Mind"]
 

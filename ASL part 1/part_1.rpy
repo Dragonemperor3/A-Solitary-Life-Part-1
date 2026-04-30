@@ -77,7 +77,7 @@ label wake_up:
         c "Thanks, Naomi!"
         Nm smile "It's no problem!"
         Nm normal "By the way, Bryce told me to take today off, so we have the whole day to ourselves."
-    $ anna_cured = persistent.eckannacured #makes it easier so I don't have to call the persistent every time
+    $ anna_cured = persistent.eckannacured or persistent.annagoodending == True #update: no longer requires not-so-tragic-hero
     Nm normal "What do you think we should do?"
     c "I just got up, give me some time."
     Nm "Sorry, I just wandered if you had any ideas."

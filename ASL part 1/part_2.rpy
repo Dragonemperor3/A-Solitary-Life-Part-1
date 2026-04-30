@@ -557,7 +557,7 @@ label player_meeting:
     play sound "fx/door/door_open.wav"
     $ renpy.pause(1)
     show naomi normal with dissolve
-    $ activities.append("player apartment")
+    $ went_naomi = False
     Nm "There you are!"
     c "Isn't it a little early for you?"
     if job == "police":
@@ -721,7 +721,7 @@ label naomi_meeting:
     Nm "Welcome, [player_name]. Come in!"
     scene ecknaomiapt01 with fade #main room
     m "I look at the clock."
-    $ activities.append("naomi apartment")
+    $ went_naomi = True
     m "Only 5:06 PM. It's not as late as I thought."
     c "It's pretty early for you. Don't you usually get out later?"
     show naomi normal with dissolve
@@ -862,7 +862,7 @@ label choice2:
             m "I've only known her for a few months. Am I finally ready to sleep with her for real?"
             $ asked_once = True
             jump choice2
-    if "player apartment" in activities:
+    if went_naomi == False:
         Nm smile "By the way, I have something planned next time we're free."
         c "Ooh, what is it?"
         Nm "It's a surprise."
@@ -879,5 +879,3 @@ label choice2:
     s "Part one ends here. Part two will be coming eventually, don't worry."
     s "For now, this is the end."
     jump ml_main_menu
-    scene naomi_bedroom_day with fade
-    #if said yes, talk about last night in the second part
