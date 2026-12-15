@@ -1,3 +1,4 @@
+default goal = None
 label police_force:
     scene office with fade
     play music "mx/prophecy.ogg" fadein 1.0
