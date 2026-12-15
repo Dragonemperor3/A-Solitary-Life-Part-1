@@ -1,4 +1,6 @@
 #thanks to Nyxondria on Discord for helping me set up the mod
+default activities = []
+default sunburn = False
 label wake_up:
     c "They found out about the authorities' instructions to Reza."
     c "I had to explain to them that I had nothing to do with him."
