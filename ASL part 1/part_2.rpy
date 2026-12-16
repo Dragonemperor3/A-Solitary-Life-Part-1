@@ -4,39 +4,39 @@ label police_force:
     play music "mx/prophecy.ogg" fadein 1.0
     m "Now where are they..."
     m "After searching for a while, I find Bryce."
-    show bryce normal with dissolve
+    show bryce normal b with dissolve
     Br "Hi [player_name]! What are you doing here?"
     c "Maverick told me you needed help."
     Br "He's right. After the Reza case, we realized just how understaffed we actually are."
     c "Naomi does seem to work a lot, doesn't she?"
-    Br laugh "She does. I like her, but she doesn't know when to take a break."
-    Br sad "This is not good for her in the long run."
+    Br laugh b "She does. I like her, but she doesn't know when to take a break."
+    Br sad b "This is not good for her in the long run."
     c "Maybe I could take some pressure off her."
-    Br normal "That would do not just her, but the whole town some good."
-    Br sad "Reza may be dead, but the panic around him isn't."
+    Br normal b "That would do not just her, but the whole town some good."
+    Br sad b "Reza may be dead, but the panic around him isn't."
     c "What do you mean?"
     Br "People have been calling us constantly, asking for protection. They don't realize it was no longer needed."
     c "But didn't you have a phone at the beach? Why didn't it ring?"
-    Br normal "Because Kalinth has been taking up the calls that day, and she would only contact us for more serious cases."
-    c "So does that mean I can join the force."
-    Br smirk "Absolutely. We'll show you what to do."
+    Br normal b "Because Kalinth has been taking up the calls that day, and she would only contact us for more serious cases."
+    c "So does that mean I can join the force?"
+    Br smirk b "Absolutely. We'll show you what to do."
     Br "Follow me."
     scene hatchery with fade
     c "Why are we at the orphanage again? Were more eggs stolen?"
-    show bryce sad with dissolve
+    show bryce sad b with dissolve
     Br "Something was stolen, but it wasn't eggs."
     Br "One of the staff was robbed."
     c "So you'd like me to help investigate?"
-    Br laugh "You're not ready for this."
+    Br laugh b "You're not ready for this."
     c "But you asked me for help on investigations before?"
     Br "I gave you the easy part. This is the real deal."
     #i want to do research for this part to make it decently accurate
     Br "You're going to work your way up. I'll walk you through this. You'll learn."
     c "Ok, Bryce."
-    Br smirk "It's \"Chief\" now."
+    Br smirk b "It's \"Chief\" now."
     c "Sorry, Chief."
-    Br laugh "Don't worry, it's your first day."
-    Br normal "Anyway, the first step is to make sure the area is secure and that no one is injured."
+    Br laugh b "Don't worry, it's your first day."
+    Br normal b "Anyway, the first step is to make sure the area is secure and that no one is injured."
     Br "You can start off with checking if everyone is safe."
     Br "If not, there is a first aid kit in the hallway."
     c "No problem, Chief."
@@ -81,15 +81,15 @@ label police_force:
     hide sebastian with dissolve
     m "I continued checking every room until I found everyone. Thankfully, no one was injured."
     show hatchery with fade
-    show bryce stern with dissolve
+    show bryce stern b with dissolve
     Br "What happened? What took so long?"
     c "I talked to Remy and Adine."
     c "And Sebastian was already there."
-    Br normal "I guess I should've told you that you need to learn to not waste time talking to people about personal matters. Time is everything."
+    Br normal b "I guess I should've told you that you need to learn to not waste time talking to people about personal matters. Time is everything."
     Br "Does anyone need medical attention?"
     c "Thankfully, no."
-    Br smirk "That's great to hear!"
-    Br normal "The next step is gathering evidence."
+    Br smirk b "That's great to hear!"
+    Br normal b "The next step is gathering evidence."
     scene black with fade
     window show
     n "We spent a lot of time on this."

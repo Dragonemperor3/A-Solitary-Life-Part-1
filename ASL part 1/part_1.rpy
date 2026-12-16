@@ -10,7 +10,6 @@ label wake_up:
     c "We should probably get some sleep. It's almost 11 P.M."
     Nm "Yeah, we should."
     Nm smile "Are we still sleeping together?"
-    $ activities = []
     menu:
         "Yes":
             c "Of course. You know I could never deny you that."
